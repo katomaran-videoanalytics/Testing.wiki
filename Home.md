@@ -1,3 +1,22 @@
+
+## Dataset
+
+Incam Url and Outcam Url:
+
+https://github.com/katomaran-videoanalytics/VehicleRecognition/wiki/Dataset
+
+## Model
+
+Incam URL:
+
+https://drive.google.com/open?id=1dZIDDvL0APV7hWLF6NtI0376gjJwP36U
+
+Outcam URL:
+
+https://drive.google.com/open?id=10OnkrAIrKti_mhrQZxOKq6nkH3wUIH6F
+
+
+
 ### Working of Outnum_detection_testing
 ![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/test2.png)
 

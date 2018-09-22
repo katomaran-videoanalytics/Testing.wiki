@@ -1,9 +1,9 @@
 
 ## Dataset
 
-Incam Url and Outcam Url:
+Outcam Url:
 
-https://github.com/katomaran-videoanalytics/VehicleRecognition/wiki/Dataset
+https://drive.google.com/open?id=1uM0TmsjxUKRyrDBn1MuOv7hIdvuexKGk
 
 ## Model
 
